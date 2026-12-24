@@ -2693,3 +2693,12 @@ textarea:focus-visible {
   padding: 6px 0;
   font-weight: 600;
 }
+
+/* Project screenshots */
+.card-shot {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 12px 0 4px;
+  border-radius: 12px;
+}
