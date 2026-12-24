@@ -2618,3 +2618,35 @@ textarea:focus-visible {
   gap: 6px;
   line-height: 1.45;
 }
+
+/* Contact form fields */
+.contact-form .form-group {
+  gap: 8px;
+}
+
+.contact-form label {
+  color: var(--text-white);
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  min-height: 50px;
+  padding: 12px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 12px;
+  background: rgba(6, 8, 13, 0.75);
+}
+
+.contact-form textarea {
+  min-height: 130px;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  border-color: #8FB4FF;
+}
