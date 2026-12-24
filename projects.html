@@ -3,13 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects & Case Studies — Sai Deepak (Senior XR Engineer)</title>
+  <title>Projects | Sai Deepak, Senior XR Developer</title>
+  <meta name="description" content="20 Unity, XR, WebGL, digital twin and mobile game projects by Sai Deepak, Senior XR Developer in Hyderabad.">
+  <link rel="canonical" href="https://psdeepn.github.io/sdportfolio/projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects | Sai Deepak, Senior XR Developer">
+  <meta property="og:description" content="20 Unity, XR, WebGL, digital twin and mobile game projects by Sai Deepak, Senior XR Developer in Hyderabad.">
+  <meta property="og:url" content="https://psdeepn.github.io/sdportfolio/projects.html">
+  <meta property="og:image" content="https://psdeepn.github.io/sdportfolio/Images/ezgif-frame-001.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233D7EFF'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='white'%3ESD%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
 </head>
 <body class="projects-page-body">
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- Ambient Dark Gradient Background Overlay -->
   <div class="ambient-gradient-overlay"></div>
@@ -18,12 +28,14 @@
   <header class="navbar">
     <div class="nav-container">
       <a href="index.html" class="brand-logo">Sai Deepak<span class="logo-accent">.xr</span></a>
-      <nav class="nav-menu">
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="nav-menu" aria-label="Main">
         <a href="index.html#home" class="nav-link">Home</a>
         <a href="index.html#about" class="nav-link">About</a>
         <a href="index.html#experience" class="nav-link">Experience</a>
         <a href="projects.html" class="nav-link active">Projects</a>
         <a href="index.html#skills" class="nav-link">Skills</a>
+        <a href="resume.html" class="nav-link">Resume</a>
         <a href="index.html#contact" class="btn-pill btn-pill-nav">
           <span>Get in touch</span>
           <span class="arrow-circle">
@@ -37,67 +49,192 @@
   </header>
 
   <!-- Main Projects Wrapper -->
-  <main class="content-wrapper">
+  <main id="main" class="content-wrapper">
 
     <!-- Hero Header & Title Subtext -->
     <section id="projects-hero" class="projects-hero-section">
       <div class="projects-hero-content">
         <div class="badge-pill"><span class="badge-dot"></span> PORTFOLIO SHOWCASE</div>
-        <h1 class="projects-hero-title">Featured XR Projects<br><span class="hero-title-sub">& Spatial Systems</span></h1>
-        <p class="projects-hero-subtext">A selection of enterprise XR platforms, AI conversational avatars, WebGL training tools, and spatial VR applications built for global organizations.</p>
+        <h1 class="projects-hero-title">Projects</h1>
+        <p class="projects-hero-subtext">Enterprise XR, WebGL training, AI avatars, digital twins and mobile games, all built with Unity, C# or WebXR.</p>
       </div>
 
       <!-- Filter Tabs -->
-      <div class="filter-bar">
-        <button class="filter-btn active">All Work <span class="filter-count">5</span></button>
-        <button class="filter-btn">AI & Digital Humans <span class="filter-count">1</span></button>
-        <button class="filter-btn">WebGL & Training <span class="filter-count">2</span></button>
-        <button class="filter-btn">VR & Spatial Retail <span class="filter-count">2</span></button>
+      <div class="filter-bar" role="group" aria-label="Filter projects">
+        <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All work <span class="filter-count">20</span></button>
+        <button type="button" class="filter-btn" data-filter="health" aria-pressed="false">Healthcare <span class="filter-count">5</span></button>
+        <button type="button" class="filter-btn" data-filter="retail" aria-pressed="false">Retail <span class="filter-count">8</span></button>
+        <button type="button" class="filter-btn" data-filter="ai" aria-pressed="false">AI and avatars <span class="filter-count">2</span></button>
+        <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">WebGL and WebXR <span class="filter-count">5</span></button>
+        <button type="button" class="filter-btn" data-filter="twin" aria-pressed="false">Digital twin <span class="filter-count">1</span></button>
+        <button type="button" class="filter-btn" data-filter="games" aria-pressed="false">Mobile games <span class="filter-count">6</span></button>
       </div>
     </section>
 
     <!-- Featured Projects Grid -->
     <section class="all-projects-grid-section">
       <div class="projects-grid-full">
-
-        <!-- Project Card 1 -->
-        <article class="project-card-full">
+        <article id="digital-factory-automated-blueprint-to-3d-pipeline" class="project-card-full" data-cats="twin">
           <div class="card-details">
             <div class="card-meta">
-              <span class="card-cat">AI + XR / Digital Humans</span>
-              <span class="card-year">Healthcare</span>
+              <span class="card-cat">Digital Twin / Editor Tooling</span>
+              <span class="card-year">Jul 2026 – Present</span>
             </div>
-            <h3 class="card-title">AI Powered Medical XR Assistant</h3>
-            <p class="card-desc">Interactive AI avatar capable of real-time voice conversations, subtitle generation, and medical guidance for clinical training scenarios.</p>
+            <h2 class="card-title">Digital Factory — Automated Blueprint-to-3D Pipeline</h2>
+            <p class="card-desc">Unity Editor-based toolchain converting architectural blueprint data into 3D factory environments. Built automated workflows for wall detection, scale calibration, footprint generation, and floor/slab creation — reusable across structurally different buildings.</p>
             <div class="tech-tags">
-              <span>Unity</span><span>AI</span><span>Speech Recognition</span><span>TTS</span><span>Digital Human</span>
+              <span>Unity</span><span>C#</span><span>Editor Tooling</span><span>Digital Twin</span>
             </div>
           </div>
         </article>
 
-        <!-- Project Card 2 -->
-        <article class="project-card-full">
+        <article id="anatomy-studio-webxr" class="project-card-full" data-cats="health web">
           <div class="card-details">
             <div class="card-meta">
-              <span class="card-cat">Enterprise WebGL & Optimization</span>
-              <span class="card-year">Training</span>
+              <span class="card-cat">WebXR / Medical Education</span>
+              <span class="card-year">Jun 2026 – Present</span>
             </div>
-            <h3 class="card-title">Interactive Medical Device Training</h3>
-            <p class="card-desc">Enterprise WebGL application used for global product demonstrations and interactive training. Reduced build size from nearly 2GB to around 30MB through deep shader, asset, and texture optimization.</p>
+            <h2 class="card-title">Anatomy Studio (WebXR)</h2>
+            <p class="card-desc">Production WebXR application featuring eight interactive organ models with animated physiological processes, a narrated guided-tour system, presenter/cross-window mode for synchronized presentations, and adaptive visual quality across devices.</p>
             <div class="tech-tags">
-              <span>Unity</span><span>WebGL</span><span>C#</span><span>Performance</span><span>Optimization</span>
+              <span>WebXR</span><span>WebGL</span><span>JavaScript</span><span>Unity</span>
             </div>
           </div>
         </article>
 
-        <!-- Project Card 3 -->
-        <article class="project-card-full">
+        <article id="ai-powered-medical-xr-assistant-holobox" class="project-card-full" data-cats="health ai">
+          <div class="card-details">
+            <div class="card-meta">
+              <span class="card-cat">AI + XR Integration</span>
+              <span class="card-year">Dec 2025 – Present</span>
+            </div>
+            <h2 class="card-title">AI-Powered Medical XR Assistant (Holobox)</h2>
+            <p class="card-desc">Interactive AI-powered XR assistant featuring a real-time digital avatar with voice-based conversational interaction for medical training and guided experiences — connecting UI, voice systems, and avatar behavior in one immersive environment.</p>
+            <div class="tech-tags">
+              <span>Unity</span><span>C#</span><span>AI Integration</span><span>Voice/Speech</span>
+            </div>
+          </div>
+        </article>
+
+        <article id="interactive-medical-device-training" class="project-card-full" data-cats="health web">
+          <div class="card-details">
+            <div class="card-meta">
+              <span class="card-cat">WebGL / Cross-Platform</span>
+              <span class="card-year">Apr 2025 – Present</span>
+            </div>
+            <h2 class="card-title">Interactive Medical Device Training</h2>
+            <p class="card-desc">Real-time interactive training application guiding users through medical device usage with step-by-step 3D workflows. Optimized the WebGL build from ~2GB down to ~30MB, delivered across WebGL, Windows, and iOS.</p>
+            <div class="tech-tags">
+              <span>Unity</span><span>C#</span><span>WebGL</span><span>Cross-Platform</span>
+            </div>
+          </div>
+        </article>
+
+        <article id="cross-platform-virtual-retail-experience-pc-and-mobile" class="project-card-full" data-cats="retail web">
+          <div class="card-details">
+            <div class="card-meta">
+              <span class="card-cat">Cross-Platform Retail</span>
+              <span class="card-year">Aug 2022 – Present</span>
+            </div>
+            <h2 class="card-title">Cross-Platform Virtual Retail Experience — PC & Mobile</h2>
+            <p class="card-desc">Virtual retail experience allowing users to explore store environments and interact with products across PC and mobile. Adapted immersive interaction concepts for non-VR devices using mouse and touch input.</p>
+            <div class="tech-tags">
+              <span>Unity</span><span>C#</span><span>WebGL</span><span>UI/UX</span>
+            </div>
+          </div>
+        </article>
+
+        <article id="xr-retail-capability-and-interactive-demonstration-suite" class="project-card-full" data-cats="retail">
+          <div class="card-details">
+            <div class="card-meta">
+              <span class="card-cat">Client Demonstration Suite</span>
+              <span class="card-year">Aug 2022 – Present</span>
+            </div>
+            <h2 class="card-title">XR Retail Capability & Interactive Demonstration Suite</h2>
+            <p class="card-desc">Flexible Unity-based XR demonstration suite bringing together interactive retail, product visualization, and presentation capabilities for client and stakeholder demonstrations, including voice-driven interactions.</p>
+            <div class="tech-tags">
+              <span>Unity</span><span>C#</span><span>XR</span><span>Interactive UI</span>
+            </div>
+          </div>
+        </article>
+
+        <article id="virtual-retail-store-and-planogram-simulation" class="project-card-full" data-cats="retail">
+          <div class="card-details">
+            <div class="card-meta">
+              <span class="card-cat">Retail / Pharmacy Simulation</span>
+              <span class="card-year">Jun 2022 – Present</span>
+            </div>
+            <h2 class="card-title">Virtual Retail Store & Planogram Simulation</h2>
+            <p class="card-desc">Interactive virtual retail and pharmacy environments for product placement, planogram visualization, and immersive product demonstrations, with dynamic layout, lighting, and presentation switching.</p>
+            <div class="tech-tags">
+              <span>Unity</span><span>C#</span><span>Real-Time 3D</span><span>3D Optimization</span>
+            </div>
+          </div>
+        </article>
+
+        <article id="interactive-retail-and-product-visualization-unity-webgl" class="project-card-full" data-cats="retail web">
+          <div class="card-details">
+            <div class="card-meta">
+              <span class="card-cat">Product Visualization</span>
+              <span class="card-year">2022 – 2024</span>
+            </div>
+            <h2 class="card-title">Interactive Retail & Product Visualization — Unity / WebGL</h2>
+            <p class="card-desc">Reusable product interaction system supporting selection, rotation, zoom, and inspection across WebGL and desktop platforms, with responsive UI/UX for product exploration and stakeholder demonstrations.</p>
+            <div class="tech-tags">
+              <span>Unity</span><span>C#</span><span>WebGL</span><span>Real-Time 3D</span>
+            </div>
+          </div>
+        </article>
+
+        <article id="interactive-product-visualization-and-medical-fx-experience" class="project-card-full" data-cats="health">
+          <div class="card-details">
+            <div class="card-meta">
+              <span class="card-cat">VFX / Product Education</span>
+              <span class="card-year">Jun 2023 – Aug 2023</span>
+            </div>
+            <h2 class="card-title">Interactive Product Visualization & Medical FX Experience</h2>
+            <p class="card-desc">Real-time 3D product visualization using visual simulations to communicate how a product interacts within a simulated biological environment — translating complex product and scientific concepts into clear 3D visuals.</p>
+            <div class="tech-tags">
+              <span>Unity</span><span>C#</span><span>VFX</span><span>Animation</span>
+            </div>
+          </div>
+        </article>
+
+        <article id="collaborative-retail-metaverse-multiplayer-xr-experience" class="project-card-full" data-cats="retail">
+          <div class="card-details">
+            <div class="card-meta">
+              <span class="card-cat">Multiplayer XR</span>
+              <span class="card-year">Oct 2022 – Mar 2023</span>
+            </div>
+            <h2 class="card-title">Collaborative Retail Metaverse — Multiplayer XR Experience</h2>
+            <p class="card-desc">Collaborative virtual retail environment enabling multiple users to explore, communicate, and interact with products in a shared real-time 3D space, with proximity-based voice and webcam communication.</p>
+            <div class="tech-tags">
+              <span>Unity</span><span>C#</span><span>Photon</span><span>Voice Communication</span>
+            </div>
+          </div>
+        </article>
+
+        <article id="xr-experience-hub-interactive-capability-and-demonstration-platform" class="project-card-full" data-cats="ai retail">
+          <div class="card-details">
+            <div class="card-meta">
+              <span class="card-cat">AI + Demonstration Platform</span>
+              <span class="card-year">Jul 2022 – Feb 2023</span>
+            </div>
+            <h2 class="card-title">XR Experience Hub — Interactive Capability & Demonstration Platform</h2>
+            <p class="card-desc">Modular Unity-based XR demonstration platform combining presentations, product interactions, planogram/POS experiences, and an AI-powered digital avatar guide, built as a reusable component framework for future projects.</p>
+            <div class="tech-tags">
+              <span>Unity</span><span>C#</span><span>AI Integration</span><span>Voice Interaction</span>
+            </div>
+          </div>
+        </article>
+
+        <article id="brazil-vr-retail-stores" class="project-card-full" data-cats="retail">
           <div class="card-details">
             <div class="card-meta">
               <span class="card-cat">VR & Meta Quest</span>
               <span class="card-year">Retail XR</span>
             </div>
-            <h3 class="card-title">Brazil VR Retail Stores</h3>
+            <h2 class="card-title">Brazil VR Retail Stores</h2>
             <p class="card-desc">Migrated desktop retail experiences into Meta Quest VR applications with optimized performance, high framerates, and interactive product showcases.</p>
             <div class="tech-tags">
               <span>Unity</span><span>Meta Quest</span><span>VR</span><span>Spatial Computing</span>
@@ -105,14 +242,13 @@
           </div>
         </article>
 
-        <!-- Project Card 4 -->
-        <article class="project-card-full">
+        <article id="global-retail-experience" class="project-card-full" data-cats="retail">
           <div class="card-details">
             <div class="card-meta">
               <span class="card-cat">Enterprise Architecture</span>
               <span class="card-year">Global Scale</span>
             </div>
-            <h3 class="card-title">Global Retail Experience</h3>
+            <h2 class="card-title">Global Retail Experience</h2>
             <p class="card-desc">Merged multiple international retail environments into a scalable enterprise Unity project while improving loading speed, maintainability, and resource utilization.</p>
             <div class="tech-tags">
               <span>Unity</span><span>Architecture</span><span>C#</span><span>Performance</span>
@@ -120,14 +256,13 @@
           </div>
         </article>
 
-        <!-- Project Card 5 -->
-        <article class="project-card-full">
+        <article id="sweden-pharmacy-experience" class="project-card-full" data-cats="health web">
           <div class="card-details">
             <div class="card-meta">
               <span class="card-cat">Healthcare Storytelling</span>
               <span class="card-year">International</span>
             </div>
-            <h3 class="card-title">Sweden Pharmacy Experience</h3>
+            <h2 class="card-title">Sweden Pharmacy Experience</h2>
             <p class="card-desc">Developed custom animations, interactive mechanics, and immersive storytelling systems for international healthcare demonstrations.</p>
             <div class="tech-tags">
               <span>Unity</span><span>3D Animation</span><span>Healthcare</span><span>WebGL</span>
@@ -135,6 +270,89 @@
           </div>
         </article>
 
+        <article id="real-fight-3d-boxing-game" class="project-card-full" data-cats="games">
+          <div class="card-details">
+            <div class="card-meta">
+              <span class="card-cat">3D Boxing Game</span>
+              <span class="card-year">Jan – May 2022</span>
+            </div>
+            <h2 class="card-title">Real Fight — 3D Boxing Game</h2>
+            <p class="card-desc">Real-time 3D boxing game with combat mechanics and an enemy wave system. Built and deployed the Android release with Google Ads monetization.</p>
+            <div class="tech-tags">
+              <span>Unity</span><span>C#</span><span>Android</span>
+            </div>
+          </div>
+        </article>
+
+        <article id="horizon-drive-car-open-world-driving-game" class="project-card-full" data-cats="games">
+          <div class="card-details">
+            <div class="card-meta">
+              <span class="card-cat">Open-World Driving</span>
+              <span class="card-year">Jan – Dec 2021</span>
+            </div>
+            <h2 class="card-title">Horizon Drive Car — Open World Driving Game</h2>
+            <p class="card-desc">Open-world mobile driving game with free-roam exploration and time-trial challenges. Contributed to vehicle controls, camera systems, and multi-mode gameplay across large 3D environments.</p>
+            <div class="tech-tags">
+              <span>Unity</span><span>C#</span><span>Mobile</span>
+            </div>
+          </div>
+        </article>
+
+        <article id="knife-blast-arcade-action-game" class="project-card-full" data-cats="games">
+          <div class="card-details">
+            <div class="card-meta">
+              <span class="card-cat">Arcade Action</span>
+              <span class="card-year">Sep – Dec 2020</span>
+            </div>
+            <h2 class="card-title">Knife Blast — Arcade Action Game</h2>
+            <p class="card-desc">Precision-timing arcade game with knife-throwing mechanics. Built core gameplay systems including unlockable knives, coin-based progression, daily rewards, and boss encounters.</p>
+            <div class="tech-tags">
+              <span>Unity</span><span>C#</span><span>Mobile</span>
+            </div>
+          </div>
+        </article>
+
+        <article id="dot-connect-puzzle" class="project-card-full" data-cats="games">
+          <div class="card-details">
+            <div class="card-meta">
+              <span class="card-cat">500K+ Downloads</span>
+              <span class="card-year">Jan – Aug 2020</span>
+            </div>
+            <h2 class="card-title">Dot Connect Puzzle</h2>
+            <p class="card-desc">Commercial Android puzzle title reaching 500,000+ downloads. Contributed to gameplay systems, in-app purchase functionality, and mobile optimization across device configurations.</p>
+            <div class="tech-tags">
+              <span>Unity</span><span>C#</span><span>Android</span>
+            </div>
+          </div>
+        </article>
+
+        <article id="angry-man-2d-3d-adventure-platformer" class="project-card-full" data-cats="games">
+          <div class="card-details">
+            <div class="card-meta">
+              <span class="card-cat">Adventure Platformer</span>
+              <span class="card-year">Nov 2019 – Apr 2020</span>
+            </div>
+            <h2 class="card-title">Angry Man — 2D/3D Adventure Platformer</h2>
+            <p class="card-desc">Mobile adventure platformer with 30+ levels across desert, snow, night, island, and volcanic worlds. Built core player mechanics, enemy encounters, boss fights, and collectible systems.</p>
+            <div class="tech-tags">
+              <span>Unity 3D</span><span>C#</span><span>Mobile</span>
+            </div>
+          </div>
+        </article>
+
+        <article id="street-car-parking-driving-and-parking-simulator" class="project-card-full" data-cats="games">
+          <div class="card-details">
+            <div class="card-meta">
+              <span class="card-cat">Driving / Parking Sim</span>
+              <span class="card-year">Jan – Apr 2020</span>
+            </div>
+            <h2 class="card-title">Street Car Parking — Driving & Parking Simulator</h2>
+            <p class="card-desc">Mobile car parking simulator with 50+ levels and realistic driving controls. Built vehicle driving/steering/parking systems and multi-camera support for progressively challenging parking scenarios.</p>
+            <div class="tech-tags">
+              <span>Unity</span><span>C#</span><span>Mobile</span>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -147,7 +365,7 @@
         <!-- Col 1: Brand -->
         <div class="footer-col footer-col-brand">
           <a href="index.html" class="brand-logo">Sai Deepak<span class="logo-accent">.xr</span></a>
-          <p class="footer-tagline">Senior XR Engineer • Unity Developer • AI + XR Solutions<br>Building immersive technology for the next generation.</p>
+          <p class="footer-tagline">Senior XR Developer. Unity, C#, WebXR and real-time 3D.</p>
         </div>
 
         <!-- Col 2: Navigation -->
@@ -166,9 +384,10 @@
         <div class="footer-col">
           <span class="footer-col-head">CONNECT</span>
           <ul class="footer-link-list">
-            <li><a href="https://www.linkedin.com/in/psdeepn/" target="_blank" rel="noopener">LinkedIn 🔗</a></li>
-            <li><a href="https://github.com/psdeepn" target="_blank" rel="noopener">GitHub 💻</a></li>
-            <li><a href="index.html#contact">Get in Touch ✉️</a></li>
+            <li><a href="https://www.linkedin.com/in/psdeepn/" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="https://github.com/psdeepn" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="index.html#contact">Get in touch</a></li>
+            <li><a href="resume.html">Resume</a></li>
           </ul>
         </div>
 
@@ -189,5 +408,6 @@
     </div>
   </footer>
 
+  <script src="site.js"></script>
 </body>
 </html>

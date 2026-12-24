@@ -1,13 +1,7 @@
 const TOTAL_FRAMES = 300;
 const images = [];
-let loadedCount = 0;
-
 const canvas = document.getElementById('animation-canvas');
 const ctx = canvas.getContext('2d');
-
-const loader = document.getElementById('loader');
-const loaderText = document.getElementById('loader-text');
-const progressBar = document.getElementById('progress-bar');
 
 let targetFrame = 0;
 let currentFrame = 0;
@@ -31,46 +25,54 @@ function getFrameUrl(index) {
   return `Images/ezgif-frame-${frameNum}.jpg`;
 }
 
-// Preload all 300 image frames
-function preloadImages() {
-  for (let i = 0; i < TOTAL_FRAMES; i++) {
-    const img = new Image();
-    img.src = getFrameUrl(i);
+// Load frames in the background, coarse to fine, so the page is usable at once
+// and scrolling works before every frame has arrived.
+function getLoadOrder() {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return [0];
 
-    img.onload = () => {
-      loadedCount++;
-      const progress = Math.round((loadedCount / TOTAL_FRAMES) * 100);
-      if (loaderText) loaderText.innerText = `Loading ${progress}%`;
-      if (progressBar) progressBar.style.width = `${progress}%`;
-
-      if (loadedCount === TOTAL_FRAMES) {
-        onAllImagesLoaded();
-      }
-    };
-
-    img.onerror = () => {
-      loadedCount++;
-      if (loadedCount === TOTAL_FRAMES) {
-        onAllImagesLoaded();
-      }
-    };
-
-    images.push(img);
+  const lightweight = window.innerWidth <= 768 || (navigator.connection && navigator.connection.saveData);
+  const finestStep = lightweight ? 4 : 1;
+  const order = new Set([0]);
+  for (const step of [32, 16, 8, 4, 2, 1]) {
+    if (step < finestStep) break;
+    for (let i = 0; i < TOTAL_FRAMES; i += step) order.add(i);
   }
+  return [...order];
 }
 
-function onAllImagesLoaded() {
-  if (loader) loader.classList.add('hidden');
-  resizeCanvas();
-  updateTargetFrame();
-  requestAnimationFrame(animLoop);
+function loadFrames() {
+  const queue = getLoadOrder();
+
+  const loadNext = () => {
+    if (queue.length === 0) return;
+    const index = queue.shift();
+    const img = new Image();
+    img.onload = () => {
+      images[index] = img;
+      render();
+      loadNext();
+    };
+    img.onerror = loadNext;
+    img.src = getFrameUrl(index);
+  };
+
+  for (let i = 0; i < 6; i++) loadNext();
+}
+
+// Closest frame that has finished loading
+function getNearestImage(index) {
+  for (let offset = 0; offset < TOTAL_FRAMES; offset++) {
+    const img = images[index - offset] || images[index + offset];
+    if (img) return img;
+  }
+  return null;
 }
 
 // Draw specified frame onto canvas with full-bleed cover scaling
 function renderFrame(index) {
   const frameIndex = Math.min(TOTAL_FRAMES - 1, Math.max(0, Math.round(index)));
-  const img = images[frameIndex];
-  if (!img || !img.complete) return;
+  const img = getNearestImage(frameIndex);
+  if (!img) return;
 
   ctx.clearRect(0, 0, canvas.width, canvas.height);
 
@@ -139,4 +141,7 @@ function render() {
   renderFrame(currentFrame);
 }
 
-preloadImages();
+resizeCanvas();
+updateTargetFrame();
+loadFrames();
+requestAnimationFrame(animLoop);
