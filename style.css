@@ -2650,3 +2650,46 @@ textarea:focus-visible {
 .contact-form textarea:focus {
   border-color: #8FB4FF;
 }
+
+/* Recommendation and store links */
+.recommendation {
+  margin: 40px 0 0;
+}
+
+.recommendation blockquote {
+  margin: 0;
+  padding: 24px;
+  border: 1px solid rgba(143, 180, 255, 0.35);
+  border-radius: 20px;
+  background: rgba(10, 14, 26, 0.85);
+  color: var(--text-white);
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.recommendation figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin-top: 14px;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.recommendation figcaption strong {
+  color: var(--text-white);
+}
+
+.recommendation a,
+.store-link {
+  color: #8FB4FF;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.store-link {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 6px 0;
+  font-weight: 600;
+}
