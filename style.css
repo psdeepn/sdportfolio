@@ -2694,10 +2694,6 @@ textarea:focus-visible {
   font-weight: 600;
 }
 
-.store-link-next {
-  margin-left: 20px;
-}
-
 /* Project screenshots */
 .card-shot {
   display: block;
